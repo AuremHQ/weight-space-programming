@@ -1,3 +1,8 @@
+---
+name: wsp-kit
+description: "Fix small open-weight models by editing their weights directly - no retraining, no fine-tuning, no gradients - with an eval gate deciding whether any edit ships."
+---
+
 # Weight-Space Programming — The Skill
 
 Use this skill on **your own small open-weight model** — one that lives in your repo or on your server, in a model, app, or piece of software you control.
