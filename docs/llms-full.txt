@@ -2,7 +2,7 @@
 # (llms-full.txt — the complete version of llms.txt)
 # Source of truth: https://github.com/AuremHQ/weight-space-programming
 # Website: https://auremhq.github.io/weight-space-programming/
-# Last updated: 26 November 2026. Numbers current as of 6 November 2026 (no new runs since).
+# Last updated: 11 December 2026 (documentation refresh). Numbers current as of 6 November 2026 (no new runs since). No 2027 results exist yet — see README 'Looking ahead to 2027'.
 
 > wsp-kit by Aurem is an engineering tool for small models. It tries to fix small open-weight models by editing their weights directly — no retraining, no fine-tuning, no gradients. An eval gate decides whether any edit ships. Free and open source (MIT).
 

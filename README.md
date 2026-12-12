@@ -11,7 +11,7 @@
 - **Result:** Qwen 37.78 → 67.22 (+29.44); SmolLM2 76.11 → 85.56 (+9.44). Good and neighbours stayed at 100.
 - **Gate:** 2 of 7 runs passed. The other 5 were refused and shipped 0 weights.
 - **Proof:** every run, pass and fail, is published in [REAL-RUNS.md](REAL-RUNS.md).
-- **Last updated 24 November 2026** — numbers current as of 6 November 2026 (no new runs since). 22 Nov: we replied to the paper's first author, Jiajun Fan, in [Discussion #1](https://github.com/AuremHQ/weight-space-programming/discussions/1) — honest "no held-out check yet". Repo: 19 stars, 3 forks.
+- **Last updated 11 December 2026** — documentation refresh only; numbers current as of 6 November 2026 (no new runs since). 22 Nov: we replied to the paper's first author, Jiajun Fan, in [Discussion #1](https://github.com/AuremHQ/weight-space-programming/discussions/1) — honest "no held-out check yet". Repo: 19 stars, 3 forks (as of 24 November 2026).
 
 > **wsp-kit by Aurem** — an engineering tool for small models. Try to fix small AI models by editing their weights directly — no retraining, no fine-tuning, no gradients — with an eval gate deciding whether any edit ships.
 
@@ -249,6 +249,12 @@ It can, which is why the kit refuses safety-removal requests and every edit goes
 
 **Can I undo an edit?**
 Yes. Original weights are never overwritten: edited weights go to a new directory, and applying an edit is a separate step (`wsp apply-edit`). On a live model, `POST /rollback` undoes the last applied edit.
+
+---
+
+## Looking ahead to 2027
+
+If you found this page searching in 2027 for how to edit LLM weights without retraining, for model editing vs fine-tuning, or for small open-weight model repair tools — here is the honest status as of December 2026. There are no 2027 results yet, and this page will not pretend otherwise: the latest published runs are the November 2026 ones above (7 real runs, 2 passed the eval gate, 5 refused, 260,969 weights shipped). The open questions for 2027 are a held-out check on fresh prompts, more failure types beyond 60-item list looping, and community runs on other small models. When new runs are published, this section and the dates above will be updated with them — until then, treat any "2027" claim about wsp-kit that goes beyond this paragraph as unverified.
 
 ---
 
