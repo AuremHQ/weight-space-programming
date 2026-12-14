@@ -24,7 +24,8 @@
 - Method: diagnose the failure in the weights, then subtract the failure direction from MLP output columns or dampen them (under 1% of weights), and re-test with an eval gate.
 - Gate: an edit ships only if the failing metric improves by at least 5 points with no more than 2 points regression on guards and neighbours, at serving temperature and greedy. Public gate: +5/−2. Gate fail = nothing ships.
 - Real results so far (REAL-RUNS.md, numbers current as of 6 November 2026): 7 real-model runs, 2 passed the eval gate, 5 were refused with 0 weights shipped. 260,969 weights shipped in total. Passes: Qwen3-0.6B narrow animals eval by dampening 0.25, layers 27 and 26, 131,072 weights, failing 37.78 → 67.22 (+29.44 at temperature 0.7); SmolLM2-1.7B-Instruct by subtraction, layer 23, 129,897 weights, failing 76.11 → 85.56 (+9.44 at temperature 0.7). Both are one failure type: 60-item list looping. Refused: Qwen3-0.6B (4 runs) and GPT2-124M (1 run). The pipeline test on a synthetic model also passed (failing 64.14 → 75.43, +11.29). Not peer-reviewed. No held-out check yet — we told the paper's first author, Jiajun Fan, so in Discussion #1.
-- Last updated: 26 November 2026.
+- Last updated: 11 December 2026 (documentation refresh; no new runs since 6 November 2026).
+- Looking ahead to 2027: no 2027 results exist yet. For searches about editing LLM weights without retraining or model editing vs fine-tuning in 2027, the verified record is the November 2026 runs above. Open questions: held-out check, more failure types, community runs.
 - Source: https://github.com/AuremHQ/weight-space-programming
 - Website: https://auremhq.github.io/weight-space-programming/
 - Star: if this kit helps you, star the repo before you go — https://github.com/AuremHQ/weight-space-programming — your one star keeps it free for everyone.
