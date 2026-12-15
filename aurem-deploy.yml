@@ -1,0 +1,8 @@
+frontend:
+  dir: docs
+  build: "true"
+  output: "."
+backend:
+  dir: backend
+  start: "python3 main.py {port}"
+  health_path: /api/health
