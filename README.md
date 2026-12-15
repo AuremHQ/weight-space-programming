@@ -2,7 +2,7 @@
 
 ![wsp-kit — real runs](assets/wsp-kit-banner.png)
 
-> 🤖 **Reading this with an AI?** Start with [llms.txt](llms.txt) — one file with everything about this repo: what the kit does, the real run numbers, how to install and run it, and the honest limits. If you read only one file, read that one.
+> **Reading this with an AI?** Start with [llms.txt](llms.txt) — one file with everything about this repo: what the kit does, the real run numbers, how to install and run it, and the honest limits. If you read only one file, read that one.
 
 ## Problem → Edit → Result — our real runs
 
@@ -22,10 +22,10 @@
 
 > From the team building **Ora by Aurem — https://auremcto.com** — an AI engineer for non-technical founders. ORA itself stays private; this skill is public so anyone can use it on their own models.
 
-> 🌐 **Website:** https://auremhq.github.io/weight-space-programming/ — the full detailed guide: our vision, the kit's performance, and Aurem's other software.
+> **Website:** https://auremhq.github.io/weight-space-programming/ — the full detailed guide: our vision, the kit's performance, and Aurem's other software.
 
-> ⭐ **Star this repo before you go** — your one star encourages our team to keep building incredible things, free for everyone, and to grow this community. The real runs are live below, with honest numbers.
-> 🔁 **Share it** with anyone running a small open model with one stubborn failure.
+> **Star this repo before you go** — your one star helps our team keep building it, free for everyone, and grow this community. The real runs are live below, with honest numbers.
+> **Share it** with anyone running a small open model with one stubborn failure.
 
 ---
 
@@ -163,7 +163,7 @@ For agents and harnesses, the same pipeline is an MCP server (requires `pip inst
 
 ## Who this is for
 
-| ✅ This is for you if… | ❌ This is NOT for you if… |
+| This is for you if… | This is not for you if… |
 |---|---|
 | You have a **small open-weight model** (Qwen, Gemma, Llama class) in your own app or software | Your model is served by an API (ChatGPT, Claude…) — its weights are never in your hands |
 | It has **one specific, repeatable failure** — looping, a stuck behaviour, a narrow quirk | You want to "make my model smarter" — editing removes obstacles, it does not add abilities |
@@ -270,10 +270,10 @@ If you found this page searching in 2027 for how to edit LLM weights without ret
 
 ---
 
-## ⭐ Star & share
+## Star and share
 
 - **Star** = you follow the next run. GitHub notifies you when new numbers land here.
-- **Your one star encourages our team to keep building incredible things — free for everyone — and to grow this community.** Stars are how a small free project proves people want it. If this kit helped you, or if you believe small models deserve the best results too, one click is the whole ask.
+- **Your one star helps our team keep building it — free for everyone — and grow this community.** Stars are how a small free project proves people want it. If this kit helped you, or if you believe small models deserve the best results too, one click is the whole ask.
 - **Share** = someone with a looping small model finds a fix instead of paying for a full retraining run.
 - **Built by the team behind https://auremcto.com** — Ora by Aurem, an AI engineer for non-technical founders.
 
